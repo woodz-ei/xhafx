@@ -5,48 +5,49 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 104.18.41.190
+  server: 162.159.254.3
   port: 443
   udp: true
   type: vless
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   tls: true
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vl-53580685
-    headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
-- name: 🌐 其他地区 (Other) 02 - xiaohe
-  server: 104.18.41.190
-  port: 443
-  udp: true
-  type: vless
-  uuid: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-  tls: true
-  servername: jp.bbusxxxh.top
+  servername: jp3.yohototo.top
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /images
+    path: /tyxyws
     headers:
-      Host: jp.bbusxxxh.top
-- name: 🌐 其他地区 (Other) 03 - xiaohe
-  server: 104.18.41.190
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 02 - xiaohe
+  server: 162.159.254.3
   port: 443
   udp: true
   type: vless
-  uuid: b2593749-691c-428c-9481-14979cba3446
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   tls: true
-  servername: xi.tbv.ccwu.cc
+  servername: jp3.yohototo.top
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /
+    path: /tyxyws
     headers:
-      Host: xi.tbv.ccwu.cc
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 03 - xiaohe
+  server: 162.159.254.3
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 proxy-groups:
 - name: PROXIES
   type: select
