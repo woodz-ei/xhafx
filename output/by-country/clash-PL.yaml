@@ -16,19 +16,6 @@ proxies:
   skip-cert-verify: false
   client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: go-obsh-auto-drun.keno.su
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5a9af404-4b34-4f21-a6b3-5cf506579722
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: -r5xcA3iTzAf63kkb0VIILrLHH1VUq550pFZ-M74Jlc
-    short-id: de
-  servername: go-obsh-auto-drun.keno.su
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
   server: lesson14.schoolpizorbz.xyz
   port: 443
   udp: true
@@ -41,7 +28,7 @@ proxies:
     short-id: d52f9a703c9bf2d9
   servername: lesson14.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
+- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
   server: lesson1.schoolpizorbz.xyz
   port: 443
   udp: true
@@ -62,7 +49,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 01 - xiaohe
   - 🇵🇱 波兰 (Poland) 02 - xiaohe
   - 🇵🇱 波兰 (Poland) 03 - xiaohe
-  - 🇵🇱 波兰 (Poland) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -71,6 +57,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 01 - xiaohe
   - 🇵🇱 波兰 (Poland) 02 - xiaohe
   - 🇵🇱 波兰 (Poland) 03 - xiaohe
-  - 🇵🇱 波兰 (Poland) 04 - xiaohe
 rules:
 - MATCH,PROXIES
