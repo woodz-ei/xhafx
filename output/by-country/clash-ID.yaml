@@ -5,19 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇩 印尼 (Indonesia) 01 - xiaohe
-  server: 110.232.84.214
+  server: 8.215.78.38
   port: 443
   udp: true
-  type: vless
-  uuid: c3d91e48-6d7c-406d-aea3-b99c575dcd80
-  tls: true
-  servername: id1vpn.jagoanip.my.id
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: id1vpn.jagoanip.my.id
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
 proxy-groups:
 - name: PROXIES
   type: select
