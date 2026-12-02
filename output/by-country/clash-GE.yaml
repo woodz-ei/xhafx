@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇪 格鲁吉亚 (Georgia) 01 - xiaohe
-  server: 6583f4t.ge2.h1clayd.shop
+  server: 196.196.148.211
   port: 443
   udp: true
   type: vless

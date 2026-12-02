@@ -5,12 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - xiaohe
-  server: 64.227.160.216
-  port: 12502
+  server: 185.67.126.88
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: Kjg1G8DFYQoxLm0wrHKjZQunu1J6ryoH
+  type: vless
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  tls: true
+  servername: kuruish.org
+  skip-cert-verify: false
 - name: 🇮🇳 印度 (India) 02 - xiaohe
   server: 187.127.191.9
   port: 8443
@@ -26,27 +28,7 @@ proxies:
   grpc-opts:
     grpc-service-name: ftp.debian.org
 - name: 🇮🇳 印度 (India) 03 - xiaohe
-  server: 13.140.56.100
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 13.140.56.100
-- name: 🇮🇳 印度 (India) 04 - xiaohe
-  server: 185.67.126.88
-  port: 443
-  udp: true
-  type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  tls: true
-  servername: kuruish.org
-  skip-cert-verify: false
-- name: 🇮🇳 印度 (India) 05 - xiaohe
-  server: 178.212.35.198
+  server: in.smrtai.top
   port: 443
   udp: true
   type: vless
@@ -57,7 +39,7 @@ proxies:
     short-id: 6bdc8320
   servername: www.cloudflare.com
   client-fingerprint: random
-- name: 🇮🇳 印度 (India) 06 - xiaohe
+- name: 🇮🇳 印度 (India) 04 - xiaohe
   server: 194.61.31.126
   port: 2053
   udp: true
@@ -69,20 +51,18 @@ proxies:
     short-id: 83877c9bc8b1934e
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 07 - xiaohe
-  server: 152.67.8.205
-  port: 80
+- name: 🇮🇳 印度 (India) 05 - xiaohe
+  server: 13.140.56.100
+  port: 14430
   udp: true
-  type: vmess
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
   network: ws
   ws-opts:
-    path: /
+    path: /vless
     headers:
-      Host: in-152.67.8.205-0179
-- name: 🇮🇳 印度 (India) 08 - xiaohe
+      Host: 13.140.56.100
+- name: 🇮🇳 印度 (India) 06 - xiaohe
   server: 13.140.74.242
   port: 443
   udp: true
@@ -97,6 +77,19 @@ proxies:
     path: /c54a815e676d9acc
     headers:
       Host: xray-ikmqcro3-rapid-river-6.cloady.io
+- name: 🇮🇳 印度 (India) 07 - xiaohe
+  server: 152.67.8.205
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: in-152.67.8.205-0179
 proxy-groups:
 - name: PROXIES
   type: select
@@ -109,7 +102,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 05 - xiaohe
   - 🇮🇳 印度 (India) 06 - xiaohe
   - 🇮🇳 印度 (India) 07 - xiaohe
-  - 🇮🇳 印度 (India) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -122,6 +114,5 @@ proxy-groups:
   - 🇮🇳 印度 (India) 05 - xiaohe
   - 🇮🇳 印度 (India) 06 - xiaohe
   - 🇮🇳 印度 (India) 07 - xiaohe
-  - 🇮🇳 印度 (India) 08 - xiaohe
 rules:
 - MATCH,PROXIES

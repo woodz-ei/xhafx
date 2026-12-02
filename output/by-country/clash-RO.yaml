@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇴 罗马尼亚 (Romania) 01 - xiaohe
-  server: 82.152.132.211
-  port: 8044
+  server: 195.137.226.81
+  port: 2087
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k_WGcQ81J4umD9HJ2gyihbUEwOnfN_5q
+  type: trojan
+  password: QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ
+  sni: gtavi.xelviro.ir
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /wss
 proxy-groups:
 - name: PROXIES
   type: select
