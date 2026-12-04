@@ -5,25 +5,21 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇨🇿 捷克 (Czech) 01 - xiaohe",
-      "server": "153.76.190.31",
-      "server_port": 2083,
-      "uuid": "d65fb384-5029-4edf-bdc7-0f5960600e3d",
+      "tag": "🌐 其他地区 (Other) 01 - xiaohe",
+      "server": "104.21.71.249",
+      "server_port": 443,
+      "uuid": "419032d7-2247-49c9-85c8-cc454b7c11d6",
       "tls": {
         "enabled": true,
-        "server_name": "speedtestmark.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+        "server_name": "tiffany-capability-very-apartments.trycloudflare.com",
+        "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/vless-ws"
+        "path": "/vl-419032d7",
+        "headers": {
+          "Host": "tiffany-capability-very-apartments.trycloudflare.com"
+        }
       }
     },
     {
@@ -31,14 +27,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 捷克 (Czech) 01 - xiaohe"
+        "🌐 其他地区 (Other) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 捷克 (Czech) 01 - xiaohe"
+        "🌐 其他地区 (Other) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
