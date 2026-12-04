@@ -6,19 +6,23 @@
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "104.21.71.249",
+      "server": "chatgpt.com",
       "server_port": 443,
-      "uuid": "419032d7-2247-49c9-85c8-cc454b7c11d6",
+      "uuid": "55b3fd10-3658-40a2-8951-ec90932d1d30",
       "tls": {
         "enabled": true,
-        "server_name": "tiffany-capability-very-apartments.trycloudflare.com",
-        "insecure": false
+        "server_name": "sinavm2.soft10.ir",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
       "transport": {
         "type": "ws",
-        "path": "/vl-419032d7",
+        "path": "/SiNAVM-SiNAVM-SiNAVM-SiNAVM",
         "headers": {
-          "Host": "tiffany-capability-very-apartments.trycloudflare.com"
+          "Host": "sinavm2.soft10.ir"
         }
       }
     },
