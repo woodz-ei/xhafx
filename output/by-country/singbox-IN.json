@@ -6,7 +6,27 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 01 - xiaohe",
-      "server": "178.212.35.198",
+      "server": "194.61.31.126",
+      "server_port": 2053,
+      "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI",
+          "short_id": "83877c9bc8b1934e"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 02 - xiaohe",
+      "server": "in.smrtai.top",
       "server_port": 443,
       "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
       "tls": {
@@ -25,27 +45,30 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 02 - xiaohe",
-      "server": "194.61.31.126",
-      "server_port": 2053,
-      "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
+      "tag": "🇮🇳 印度 (India) 03 - xiaohe",
+      "server": "wallweb-f078.shipzo.tech",
+      "server_port": 443,
+      "uuid": "781d1198-acd2-4aa9-a823-6452b469a330",
       "tls": {
         "enabled": true,
-        "server_name": "www.apple.com",
+        "server_name": "wallweb-f078.shipzo.tech",
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI",
-          "short_id": "83877c9bc8b1934e"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "wallweb-f078.shipzo.tech"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 03 - xiaohe",
+      "tag": "🇮🇳 印度 (India) 04 - xiaohe",
       "server": "13.140.56.100",
       "server_port": 14430,
       "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
@@ -59,13 +82,13 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 04 - xiaohe",
-      "server": "cdn2.plumstatic.com",
+      "tag": "🇮🇳 印度 (India) 05 - xiaohe",
+      "server": "img2.plumstatic.com",
       "server_port": 443,
-      "uuid": "c9c0a897-3a9a-461d-9185-50654ed88180",
+      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
       "tls": {
         "enabled": true,
-        "server_name": "cdn2.plumstatic.com",
+        "server_name": "img2.plumstatic.com",
         "insecure": false,
         "utls": {
           "enabled": true,
@@ -74,10 +97,7 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "cdn2.plumstatic.com"
-        }
+        "path": "/ws"
       }
     },
     {
@@ -88,7 +108,8 @@
         "🇮🇳 印度 (India) 01 - xiaohe",
         "🇮🇳 印度 (India) 02 - xiaohe",
         "🇮🇳 印度 (India) 03 - xiaohe",
-        "🇮🇳 印度 (India) 04 - xiaohe"
+        "🇮🇳 印度 (India) 04 - xiaohe",
+        "🇮🇳 印度 (India) 05 - xiaohe"
       ]
     },
     {
@@ -98,7 +119,8 @@
         "🇮🇳 印度 (India) 01 - xiaohe",
         "🇮🇳 印度 (India) 02 - xiaohe",
         "🇮🇳 印度 (India) 03 - xiaohe",
-        "🇮🇳 印度 (India) 04 - xiaohe"
+        "🇮🇳 印度 (India) 04 - xiaohe",
+        "🇮🇳 印度 (India) 05 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
