@@ -31,19 +31,6 @@ proxies:
   grpc-opts:
     grpc-service-name: ''
 - name: 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
-  server: 45.145.56.134
-  port: 443
-  udp: true
-  type: vless
-  uuid: 881ae950-6a86-491e-aa90-7087d243637c
-  tls: true
-  servername: de5.omgcloud.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
   server: 45.145.56.45
   port: 443
   udp: true
@@ -52,11 +39,11 @@ proxies:
   tls: true
   servername: 45.145.56.78
   skip-cert-verify: false
-  client-fingerprint: edge
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
+- name: 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
   server: 196.196.149.13
   port: 25661
   udp: true
@@ -78,7 +65,6 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -88,6 +74,5 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -15,14 +15,20 @@ proxies:
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
-  client-fingerprint: chrome
+  client-fingerprint: ios
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 130.49.189.158
-  port: 43558
+  server: dsafdsdfg.whitenw.net
+  port: 12349
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  type: vless
+  uuid: de587e69-c294-4c6f-b529-0f40607b8838
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: mt7XdGPn1lYjNFEgI70w2ojlqYtCUuBiPchraqmeh3s
+    short-id: c9f29eea
+  servername: ligastavok.ru
+  client-fingerprint: safari
 proxy-groups:
 - name: PROXIES
   type: select
