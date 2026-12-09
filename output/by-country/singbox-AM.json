@@ -5,22 +5,21 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇳🇴 挪威 (Norway) 01 - xiaohe",
-      "server": "185.181.61.35",
-      "server_port": 8443,
-      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇦🇲 亚美尼亚 (Armenia) 01 - xiaohe",
+      "server": "157.228.64.73",
+      "server_port": 443,
+      "uuid": "aa96f68a-f7db-5d37-a071-de1e5216228e",
       "tls": {
         "enabled": true,
-        "server_name": "no1.nfnpx.online",
+        "server_name": "aera-reserve.duckdns.org",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ",
-          "short_id": "80658c8c412c90a1"
+          "public_key": "2YpmJrld7oOhI76U0LaU-orxCmPiyWKztRZctECUSR8",
+          "short_id": "6bd1201dde9fb11c"
         }
       }
     },
@@ -29,14 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇴 挪威 (Norway) 01 - xiaohe"
+        "🇦🇲 亚美尼亚 (Armenia) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇴 挪威 (Norway) 01 - xiaohe"
+        "🇦🇲 亚美尼亚 (Armenia) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
