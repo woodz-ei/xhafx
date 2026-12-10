@@ -11,8 +11,8 @@
       "password": "41edb44c8e",
       "tls": {
         "enabled": true,
-        "server_name": "srv-17e124.21freedom.net",
-        "insecure": false
+        "server_name": "103.88.243.142",
+        "insecure": true
       }
     },
     {
