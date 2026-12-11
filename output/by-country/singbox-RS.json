@@ -6,13 +6,17 @@
     {
       "type": "vless",
       "tag": "🇷🇸 塞尔维亚 (Serbia) 01 - xiaohe",
-      "server": "static-7wpa.sagereef.org",
+      "server": "150.40.126.39",
       "server_port": 443,
       "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
       "tls": {
         "enabled": true,
-        "server_name": "static-7wpa.sagereef.org",
-        "insecure": false
+        "server_name": "store-s73x.sagereef.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       },
       "transport": {
         "type": "grpc",
@@ -22,13 +26,17 @@
     {
       "type": "vless",
       "tag": "🇷🇸 塞尔维亚 (Serbia) 02 - xiaohe",
-      "server": "150.40.126.39",
+      "server": "150.40.126.36",
       "server_port": 443,
       "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
       "tls": {
         "enabled": true,
-        "server_name": "store-s73x.sagereef.org",
-        "insecure": false
+        "server_name": "static-7wpa.sagereef.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       },
       "transport": {
         "type": "grpc",

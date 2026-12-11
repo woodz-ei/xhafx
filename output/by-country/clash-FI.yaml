@@ -5,31 +5,82 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - xiaohe
-  server: 217.144.186.218
-  port: 2053
+  server: 45.15.165.61
+  port: 443
   udp: true
   type: vless
-  uuid: 98bf7a11-dc28-45d8-a10e-5182314adbe5
+  uuid: fab71197-5598-4a76-bbae-2fa987aee399
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
     public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
     short-id: 2d68a3ea032368b8
-  servername: cover.pulsedvpn.ru
+  servername: fi.nepulsed.org
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
+- name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
+  server: 144.31.119.0
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: cJxVAXEwGJq2WGMgSYzVXxBtHO6iPvl9fAfTP2869Sg
+    short-id: 29455a3a790acbd0
+  servername: 3mcfn.67resserv67.info
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  server: 31.76.21.209
+  port: 443
+  udp: true
+  type: hysteria2
+  password: KeEPe6sQMHPMhcquOfu2x0nDArSinU2N
+  sni: pine60.gazette.help
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
+  server: 77.83.247.149
+  port: 443
+  udp: true
+  type: vless
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 05 - xiaohe
+  server: 185.230.53.103
+  port: 443
+  udp: true
+  type: vless
+  uuid: 837ed6e3-e711-0000-b141-26d629470ead
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ru1.venturavpn.club
+  skip-cert-verify: false
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇫🇮 芬兰 (Finland) 01 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 02 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 04 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇫🇮 芬兰 (Finland) 01 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 02 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 04 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 05 - xiaohe
 rules:
 - MATCH,PROXIES

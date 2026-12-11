@@ -4,15 +4,23 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - xiaohe",
-      "server": "103.88.243.142",
-      "server_port": 11592,
-      "password": "41edb44c8e",
+      "server": "222.167.237.236",
+      "server_port": 443,
+      "uuid": "6a5c4777-1341-47ac-acc2-edd4473df18d",
       "tls": {
         "enabled": true,
-        "server_name": "103.88.243.142",
-        "insecure": true
+        "server_name": "tansy-crest.cdn.cachefleet.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "3fa1cdac1830d911"
       }
     },
     {
