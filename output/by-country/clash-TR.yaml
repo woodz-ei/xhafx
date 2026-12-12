@@ -12,41 +12,17 @@ proxies:
   uuid: 82648b5b-b01f-4bee-b9dd-260144fe6be4
   alterId: 0
   cipher: auto
-- name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  server: 45.92.219.110
-  port: 2089
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
-- name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
-  server: 45.151.31.207
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6R0TLJAkg7iU6i8cZxhTlAh4XbcjN9bTId8pC9_pYSE
-    short-id: deb082597de3b923
-  servername: tr1.nfnpx.online
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
 rules:
 - MATCH,PROXIES

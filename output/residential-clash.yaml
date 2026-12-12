@@ -4,40 +4,80 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇵🇱 波兰 (Poland) 01 (家宽) - xiaohe
-  server: nownl.cishosts.org
-  port: 8443
+- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
+  server: f01.fzvip1.com
+  port: 27100
   udp: true
   type: trojan
-  password: 0v41fgEvvR4pCDBpV2-yhBHYh7BdMHKA
-  sni: nownl.cishosts.org
-  skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe
-  server: 154.9.247.40
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
+  server: f01.fzvip1.com
+  port: 27110
+  udp: true
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 03 (家宽) - xiaohe
+  server: f01.fzvip1.com
+  port: 27190
+  udp: true
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - xiaohe
+  server: 79.182.72.146
   port: 443
   udp: true
   type: vless
-  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
-    short-id: 67e88077ab331caa
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: firefox
+- name: 🇵🇭 菲律宾 (Philippines) 05 (家宽) - xiaohe
+  server: f01.fzvip1.com
+  port: 27305
+  udp: true
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 06 (家宽) - xiaohe
+  server: f01.fzvip1.com
+  port: 27300
+  udp: true
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇵🇱 波兰 (Poland) 01 (家宽) - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
+  - 🇰🇷 韩国 (South Korea) 03 (家宽) - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 05 (家宽) - xiaohe
+  - 🇨🇦 加拿大 (Canada) 06 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱 波兰 (Poland) 01 (家宽) - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
+  - 🇰🇷 韩国 (South Korea) 03 (家宽) - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 05 (家宽) - xiaohe
+  - 🇨🇦 加拿大 (Canada) 06 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

@@ -5,35 +5,83 @@
   "outbounds": [
     {
       "type": "trojan",
-      "tag": "🇵🇱 波兰 (Poland) 01 (家宽) - xiaohe",
-      "server": "nownl.cishosts.org",
-      "server_port": 8443,
-      "password": "0v41fgEvvR4pCDBpV2-yhBHYh7BdMHKA",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
+      "server": "f01.fzvip1.com",
+      "server_port": 27100,
+      "password": "13ad57a3-0db2-417d-9da3-85c6842c2534",
       "tls": {
         "enabled": true,
-        "server_name": "nownl.cishosts.org",
-        "insecure": false
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
+      "server": "f01.fzvip1.com",
+      "server_port": 27110,
+      "password": "13ad57a3-0db2-417d-9da3-85c6842c2534",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇰🇷 韩国 (South Korea) 03 (家宽) - xiaohe",
+      "server": "f01.fzvip1.com",
+      "server_port": 27190,
+      "password": "13ad57a3-0db2-417d-9da3-85c6842c2534",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
       }
     },
     {
       "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe",
-      "server": "154.9.247.40",
+      "tag": "🇹🇷 土耳其 (Turkey) 04 (移动家宽) - xiaohe",
+      "server": "79.182.72.146",
       "server_port": 443,
-      "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "6eceedt.tr2.safetunn.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I",
-          "short_id": "67e88077ab331caa"
+          "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
+          "short_id": "35743ad235e9b7aa"
         }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇵🇭 菲律宾 (Philippines) 05 (家宽) - xiaohe",
+      "server": "f01.fzvip1.com",
+      "server_port": 27305,
+      "password": "13ad57a3-0db2-417d-9da3-85c6842c2534",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇨🇦 加拿大 (Canada) 06 (家宽) - xiaohe",
+      "server": "f01.fzvip1.com",
+      "server_port": 27300,
+      "password": "13ad57a3-0db2-417d-9da3-85c6842c2534",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
       }
     },
     {
@@ -41,16 +89,24 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 波兰 (Poland) 01 (家宽) - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
+        "🇰🇷 韩国 (South Korea) 03 (家宽) - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 04 (移动家宽) - xiaohe",
+        "🇵🇭 菲律宾 (Philippines) 05 (家宽) - xiaohe",
+        "🇨🇦 加拿大 (Canada) 06 (家宽) - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 波兰 (Poland) 01 (家宽) - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
+        "🇰🇷 韩国 (South Korea) 03 (家宽) - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 04 (移动家宽) - xiaohe",
+        "🇵🇭 菲律宾 (Philippines) 05 (家宽) - xiaohe",
+        "🇨🇦 加拿大 (Canada) 06 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

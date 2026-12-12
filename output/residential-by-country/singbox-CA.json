@@ -4,19 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇳🇴 挪威 (Norway) 01 - xiaohe",
-      "server": "dgmhuqm87ko3p.cloudfront.net",
-      "server_port": 443,
-      "uuid": "c3a8fe3a-5203-44dd-b301-28815e71dcf6",
+      "type": "trojan",
+      "tag": "🇨🇦 加拿大 (Canada) 01 (家宽) - xiaohe",
+      "server": "f01.fzvip1.com",
+      "server_port": 27300,
+      "password": "13ad57a3-0db2-417d-9da3-85c6842c2534",
       "tls": {
         "enabled": true,
-        "server_name": "dgmhuqm87ko3p.cloudfront.net",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
+        "server_name": "www.biliimg.com",
+        "insecure": true
       }
     },
     {
@@ -24,14 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇴 挪威 (Norway) 01 - xiaohe"
+        "🇨🇦 加拿大 (Canada) 01 (家宽) - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇴 挪威 (Norway) 01 - xiaohe"
+        "🇨🇦 加拿大 (Canada) 01 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
