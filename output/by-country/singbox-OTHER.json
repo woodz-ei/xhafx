@@ -6,23 +6,23 @@
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "188.114.99.137",
+      "server": "172.67.156.147",
       "server_port": 443,
-      "uuid": "ee1075f8-9e83-45d5-969d-8fd7c122d4af",
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
       "tls": {
         "enabled": true,
-        "server_name": "oracle.585456.xyz",
+        "server_name": "jp3.yohototo.top",
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
         "type": "ws",
-        "path": "/oracle-ws",
+        "path": "/tyxyws",
         "headers": {
-          "Host": "oracle.585456.xyz"
+          "Host": "jp3.yohototo.top"
         }
       }
     },

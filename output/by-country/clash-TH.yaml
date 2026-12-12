@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - xiaohe
-  server: aisplay.ais.co.th
+  server: 99.86.77.16
   port: 80
   udp: true
   type: vless

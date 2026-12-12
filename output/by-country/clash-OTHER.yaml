@@ -5,20 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 188.114.99.137
+  server: 172.67.156.147
   port: 443
   udp: true
   type: vless
-  uuid: ee1075f8-9e83-45d5-969d-8fd7c122d4af
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   tls: true
-  servername: oracle.585456.xyz
+  servername: jp3.yohototo.top
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /oracle-ws
+    path: /tyxyws
     headers:
-      Host: oracle.585456.xyz
+      Host: jp3.yohototo.top
 proxy-groups:
 - name: PROXIES
   type: select

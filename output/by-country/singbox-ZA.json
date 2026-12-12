@@ -4,26 +4,54 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇿🇦 南非 (South Africa) 01 - xiaohe",
+      "server": "187.55.160.179",
+      "server_port": 443,
+      "uuid": "35f3139f-2921-4cf3-8f8d-eee004cbfb94",
+      "tls": {
+        "enabled": true,
+        "server_name": "alder-fen.cdn.cachefleet.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "lqf494l6wg00q71y"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇿🇦 南非 (South Africa) 02 - xiaohe",
       "server": "102.133.165.160",
       "server_port": 16233,
       "method": "chacha20-ietf-poly1305",
       "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇿🇦 南非 (South Africa) 03 - xiaohe",
+      "server": "102.37.156.224",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "aduB9HGxQHjA2SBMRjkHX6"
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇿🇦 南非 (South Africa) 01 - xiaohe"
+        "🇿🇦 南非 (South Africa) 01 - xiaohe",
+        "🇿🇦 南非 (South Africa) 02 - xiaohe",
+        "🇿🇦 南非 (South Africa) 03 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇿🇦 南非 (South Africa) 01 - xiaohe"
+        "🇿🇦 南非 (South Africa) 01 - xiaohe",
+        "🇿🇦 南非 (South Africa) 02 - xiaohe",
+        "🇿🇦 南非 (South Africa) 03 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
