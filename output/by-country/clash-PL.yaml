@@ -6,26 +6,12 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaohe
   server: 217.30.10.44
-  port: 9042
+  port: 9052
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
+  password: jt2ekBNc9HuVtm2a
 - name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: 217.30.10.44
-  port: 9099
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 7heRqkPG3hg4UnRm
-- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
-  server: 217.30.10.44
-  port: 9041
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
-- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
   server: 45.198.0.190
   port: 2224
   udp: true
@@ -37,55 +23,58 @@ proxies:
     public-key: YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0
     short-id: cd
   servername: www.nvidia.com
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
+  server: 45.198.0.190
+  port: 8446
+  udp: true
+  type: vless
+  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: w4olXG-0Yac614n5CMtBO34TDu3jov6FYNKxYqhaSV8
+    short-id: a1b2c3d4e5f646
+  servername: www.nvidia.com
   client-fingerprint: randomized
-- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
-  server: 144.31.171.20
+- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
+  server: 144.31.171.1
   port: 443
   udp: true
   type: vless
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
   tls: true
   servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
+  server: api.mediatropa.cc
+  port: 443
+  udp: true
+  type: vless
+  uuid: c833fdae-5e94-4528-98a9-69d6e72fdf6f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: a8
+  servername: api.vistulamap.cc
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
+  server: fenjournal.novacelestia.live
+  port: 443
+  udp: true
+  type: vless
+  uuid: 37f72dc8-0cac-4cab-a820-9c911d0011f7
+  tls: true
+  servername: fenjournal.novacelestia.live
   skip-cert-verify: false
   client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
-  server: 144.31.4.162
-  port: 443
-  udp: true
-  type: vless
-  uuid: c3baac4e-e52f-45ef-9969-69167298387d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JaP4bhvIMW-l7T0_RkLra59DeBYI6W9XemKa8MyRPSY
-    short-id: 6c6082a2223c1d03
-  servername: utukij.ultra-page.com
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 07 - xiaohe
-  server: 45.194.66.177
-  port: 443
-  udp: true
-  type: vless
-  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 31tawwo0.virtual-network.lol
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 08 - xiaohe
-  server: 45.92.143.22
-  port: 443
-  udp: true
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-    short-id: 1463e3da6fb051f8
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: firefox
+    grpc-service-name: glush.pl.wifi.v1
 proxy-groups:
 - name: PROXIES
   type: select
@@ -97,8 +86,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 04 - xiaohe
   - 🇵🇱 波兰 (Poland) 05 - xiaohe
   - 🇵🇱 波兰 (Poland) 06 - xiaohe
-  - 🇵🇱 波兰 (Poland) 07 - xiaohe
-  - 🇵🇱 波兰 (Poland) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -110,7 +97,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 04 - xiaohe
   - 🇵🇱 波兰 (Poland) 05 - xiaohe
   - 🇵🇱 波兰 (Poland) 06 - xiaohe
-  - 🇵🇱 波兰 (Poland) 07 - xiaohe
-  - 🇵🇱 波兰 (Poland) 08 - xiaohe
 rules:
 - MATCH,PROXIES
