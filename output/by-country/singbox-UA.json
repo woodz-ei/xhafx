@@ -12,25 +12,12 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇺🇦 乌克兰 (Ukraine) 02 - xiaohe",
-      "server": "91.196.162.174",
-      "server_port": 443,
-      "uuid": "c93a0bb7-7afe-41b4-947f-2c3ed1a475b1",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl3.omgcloud.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM",
-          "short_id": ""
-        }
-      }
+      "server": "194.38.23.137",
+      "server_port": 51348,
+      "method": "chacha20-ietf-poly1305",
+      "password": "QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e"
     },
     {
       "type": "selector",

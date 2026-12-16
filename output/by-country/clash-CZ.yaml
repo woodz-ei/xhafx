@@ -16,7 +16,7 @@ proxies:
   port: 443
   udp: true
   type: vless
-  uuid: dc45b818-f610-40d2-8705-b719e37e0913
+  uuid: 5874ceeb-5b7c-417a-a233-9873b98866b4
   tls: true
   servername: api.vltavapath.top
   skip-cert-verify: false
@@ -44,7 +44,7 @@ proxies:
   port: 34812
   udp: true
   type: vless
-  uuid: abf51bb0-d189-457f-b081-efc15a10a45d
+  uuid: a449d403-11e5-4378-a215-b9b3c1c4e21d
   tls: true
   reality-opts:
     public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
