@@ -4,28 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 172.67.118.45
-  port: 2052
+- name: 🇨🇳 CN 01 - xiaohe
+  server: 39.108.113.127
+  port: 10086
   udp: true
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  type: vmess
+  uuid: c2739007-0b45-4799-8c8f-63265965d926
+  alterId: 0
+  cipher: auto
   network: ws
   ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
+    path: /
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🌐 其他地区 (Other) 01 - xiaohe
+  - 🇨🇳 CN 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🌐 其他地区 (Other) 01 - xiaohe
+  - 🇨🇳 CN 01 - xiaohe
 rules:
 - MATCH,PROXIES

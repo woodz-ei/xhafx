@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇬 埃及 (Egypt) 01 - xiaohe
-  server: 87.83.235.9
+  server: leviko-eg7467.shopingggg.ir
   port: 19999
   udp: true
   type: ss
