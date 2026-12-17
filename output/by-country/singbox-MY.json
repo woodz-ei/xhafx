@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 (Malaysia) 02 - xiaohe",
-      "server": "47.81.145.184",
+      "server": "47.250.231.20",
       "server_port": 443,
       "method": "aes-256-cfb",
       "password": "amazonskr05"
@@ -22,7 +22,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 (Malaysia) 03 - xiaohe",
-      "server": "47.81.145.236",
+      "server": "47.81.145.184",
       "server_port": 443,
       "method": "aes-256-cfb",
       "password": "amazonskr05"
