@@ -4,15 +4,24 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe",
-      "server": "iikk.j7qe.47mb.a.rros.cc",
-      "server_port": 9444,
-      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+      "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - xiaohe",
+      "server": "87.82.61.106",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "iikk.j7qe.47mb.a.rros.cc",
-        "insecure": true
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
       }
     },
     {
@@ -24,20 +33,57 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "server_port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+      "tls": {
+        "enabled": true,
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 04 (家宽) - xiaohe",
+      "server": "66.132.239.9",
+      "server_port": 1443,
+      "uuid": "003be168-dcbe-4039-84c3-4af09cf9935e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "v1-dy.ixigua.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4",
+          "short_id": "c0056ef5"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe",
-        "🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe"
+        "🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe",
+        "🇺🇸 美国 (United States) 04 (家宽) - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe",
-        "🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe"
+        "🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe",
+        "🇺🇸 美国 (United States) 04 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

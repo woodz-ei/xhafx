@@ -5,7 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇬 埃及 (Egypt) 01 - xiaohe
-  server: 87.83.235.9
+  server: 87.83.235.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇪🇬 埃及 (Egypt) 02 - xiaohe
+  server: leviko-eg7467.shopingggg.ir
   port: 19999
   udp: true
   type: ss
@@ -17,11 +28,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇪🇬 埃及 (Egypt) 01 - xiaohe
+  - 🇪🇬 埃及 (Egypt) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇪🇬 埃及 (Egypt) 01 - xiaohe
+  - 🇪🇬 埃及 (Egypt) 02 - xiaohe
 rules:
 - MATCH,PROXIES
