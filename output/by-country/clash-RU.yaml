@@ -18,12 +18,20 @@ proxies:
   servername: www.netlify.com
   client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 130.49.189.158
-  port: 43558
+  server: 82.24.145.129
+  port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  reality-opts:
+    public-key: Yqs9edYPQf-n9aL3XUk89Bi-1LmOb12n_xEKds6WXUY
+    short-id: 88c86fe6c5ac2b31
+  servername: ffde8dg.es21.yarrowly.pics
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: f281e9617e16
 proxy-groups:
 - name: PROXIES
   type: select

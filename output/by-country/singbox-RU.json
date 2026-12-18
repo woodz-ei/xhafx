@@ -25,12 +25,28 @@
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
+      "server": "82.24.145.129",
+      "server_port": 443,
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "tls": {
+        "enabled": true,
+        "server_name": "ffde8dg.es21.yarrowly.pics",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Yqs9edYPQf-n9aL3XUk89Bi-1LmOb12n_xEKds6WXUY",
+          "short_id": "88c86fe6c5ac2b31"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "f281e9617e16"
+      }
     },
     {
       "type": "selector",
