@@ -4,8 +4,19 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇷 希腊 (Greece) 01 - xiaohe
-  server: 82.47.179.16
+- name: 🇷🇸 塞尔维亚 (Serbia) 01 - xiaohe
+  server: 87.86.210.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇷🇸 塞尔维亚 (Serbia) 02 - xiaohe
+  server: 87.86.210.7
   port: 52014
   udp: true
   type: vless
@@ -22,12 +33,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇬🇷 希腊 (Greece) 01 - xiaohe
+  - 🇷🇸 塞尔维亚 (Serbia) 01 - xiaohe
+  - 🇷🇸 塞尔维亚 (Serbia) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇷 希腊 (Greece) 01 - xiaohe
+  - 🇷🇸 塞尔维亚 (Serbia) 01 - xiaohe
+  - 🇷🇸 塞尔维亚 (Serbia) 02 - xiaohe
 rules:
 - MATCH,PROXIES
