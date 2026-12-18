@@ -4,15 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇨🇳 CN 01 - xiaohe",
-      "server": "39.108.113.127",
-      "server_port": 10086,
-      "uuid": "c2739007-0b45-4799-8c8f-63265965d926",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/"
+      "type": "trojan",
+      "tag": "🇲🇴 MO 01 - xiaohe",
+      "server": "gzcmtj.alibabaapi6.com",
+      "server_port": 33028,
+      "password": "847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "bing.com",
+        "insecure": true
       }
     },
     {
@@ -20,14 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇳 CN 01 - xiaohe"
+        "🇲🇴 MO 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇳 CN 01 - xiaohe"
+        "🇲🇴 MO 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

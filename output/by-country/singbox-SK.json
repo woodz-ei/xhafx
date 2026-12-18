@@ -6,8 +6,8 @@
     {
       "type": "vmess",
       "tag": "🇸🇰 斯洛伐克 (Slovakia) 01 - xiaohe",
-      "server": "178.83.150.6",
-      "server_port": 11371,
+      "server": "217.79.119.67",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -32,8 +32,8 @@
     {
       "type": "vmess",
       "tag": "🇸🇰 斯洛伐克 (Slovakia) 03 - xiaohe",
-      "server": "217.79.119.67",
-      "server_port": 1270,
+      "server": "178.83.150.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -45,7 +45,7 @@
     {
       "type": "vless",
       "tag": "🇸🇰 斯洛伐克 (Slovakia) 04 - xiaohe",
-      "server": "178.83.150.16",
+      "server": "178.83.150.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -54,7 +54,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -66,7 +66,7 @@
     {
       "type": "vless",
       "tag": "🇸🇰 斯洛伐克 (Slovakia) 05 - xiaohe",
-      "server": "178.83.150.7",
+      "server": "178.83.150.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -75,7 +75,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
