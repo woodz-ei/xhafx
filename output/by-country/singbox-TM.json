@@ -20,12 +20,40 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "vmess",
+      "tag": "🇹🇲 TM 03 - xiaohe",
+      "server": "212.60.154.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇲 TM 04 - xiaohe",
+      "server": "212.60.154.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇹🇲 TM 01 - xiaohe",
-        "🇹🇲 TM 02 - xiaohe"
+        "🇹🇲 TM 02 - xiaohe",
+        "🇹🇲 TM 03 - xiaohe",
+        "🇹🇲 TM 04 - xiaohe"
       ]
     },
     {
@@ -33,7 +61,9 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇲 TM 01 - xiaohe",
-        "🇹🇲 TM 02 - xiaohe"
+        "🇹🇲 TM 02 - xiaohe",
+        "🇹🇲 TM 03 - xiaohe",
+        "🇹🇲 TM 04 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
