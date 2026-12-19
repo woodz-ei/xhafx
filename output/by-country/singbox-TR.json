@@ -14,8 +14,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
-      "server": "168.222.66.15",
-      "server_port": 11371,
+      "server": "168.222.66.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -27,8 +27,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇷 土耳其 (Turkey) 03 - xiaohe",
-      "server": "168.222.66.17",
-      "server_port": 1270,
+      "server": "168.222.66.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
