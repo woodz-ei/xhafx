@@ -59,13 +59,13 @@
     {
       "type": "trojan",
       "tag": "🇦🇺 澳大利亚 (Australia) 06 - xiaohe",
-      "server": "87.121.33.206",
+      "server": "inviting-serval.otter826.click",
       "server_port": 443,
       "password": "UX82473651",
       "tls": {
         "enabled": true,
         "server_name": "inviting-serval.otter826.click",
-        "insecure": true
+        "insecure": false
       }
     },
     {

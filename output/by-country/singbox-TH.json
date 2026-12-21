@@ -14,8 +14,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇭 泰国 (Thailand) 02 - xiaohe",
-      "server": "158.173.247.130",
-      "server_port": 11371,
+      "server": "82.110.49.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -25,17 +25,16 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇹🇭 泰国 (Thailand) 03 - xiaohe",
-      "server": "aisplay.ais.co.th",
-      "server_port": 80,
-      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
-      "transport": {
-        "type": "ws",
-        "path": "/yay",
-        "headers": {
-          "Host": "d37bawnvqx75hf.cloudfront.net"
-        }
+      "server": "158.173.247.130",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -67,6 +66,32 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 06 - xiaohe",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
+      "transport": {
+        "type": "ws",
+        "path": "/yay",
+        "headers": {
+          "Host": "d37bawnvqx75hf.cloudfront.net"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇭 泰国 (Thailand) 07 - xiaohe",
+      "server": "8.213.195.38",
+      "server_port": 31674,
+      "uuid": "59cb4547-90df-4a42-80a9-f610d15b0323",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/111"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -75,7 +100,9 @@
         "🇹🇭 泰国 (Thailand) 02 - xiaohe",
         "🇹🇭 泰国 (Thailand) 03 - xiaohe",
         "🇹🇭 泰国 (Thailand) 04 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 05 - xiaohe"
+        "🇹🇭 泰国 (Thailand) 05 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 06 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 07 - xiaohe"
       ]
     },
     {
@@ -86,7 +113,9 @@
         "🇹🇭 泰国 (Thailand) 02 - xiaohe",
         "🇹🇭 泰国 (Thailand) 03 - xiaohe",
         "🇹🇭 泰国 (Thailand) 04 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 05 - xiaohe"
+        "🇹🇭 泰国 (Thailand) 05 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 06 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 07 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
