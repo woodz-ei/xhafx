@@ -4,25 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇨🇳 CN 01 - xiaohe",
-      "server": "172.67.128.53",
-      "server_port": 2087,
-      "password": "c08498df-c401-4371-b517-159ccd497137",
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe",
+      "server": "38.107.234.57",
+      "server_port": 8443,
+      "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
       "tls": {
         "enabled": true,
-        "server_name": "vota-hp92.kabe-j644wz.workers.dev",
+        "server_name": "3h-kazakhstan1.09vpn.com",
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
         "type": "ws",
-        "path": "/stream/DEVCOP/159ccd497137/loc-0?ed=2048",
+        "path": "/vless/",
         "headers": {
-          "Host": "vota-hp92.kabe-j644wz.workers.dev"
+          "Host": "3h-kazakhstan1.09vpn.com"
         }
       }
     },
@@ -31,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇳 CN 01 - xiaohe"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇳 CN 01 - xiaohe"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
