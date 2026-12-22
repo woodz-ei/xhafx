@@ -27,13 +27,16 @@ proxies:
   sni: liked-doe.otter826.click
   skip-cert-verify: true
 - name: 🇦🇺 澳大利亚 (Australia) 04 - xiaohe
-  server: 87.121.33.113
-  port: 443
+  server: 158.173.18.8
+  port: 1270
   udp: true
-  type: trojan
-  password: UX82473651
-  sni: glad-mallard.otter826.click
-  skip-cert-verify: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇦🇺 澳大利亚 (Australia) 05 - xiaohe
   server: 158.173.18.208
   port: 1270
@@ -46,13 +49,13 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇦🇺 澳大利亚 (Australia) 06 - xiaohe
-  server: inviting-serval.otter826.click
+  server: 87.121.33.113
   port: 443
   udp: true
   type: trojan
   password: UX82473651
-  sni: inviting-serval.otter826.click
-  skip-cert-verify: false
+  sni: glad-mallard.otter826.click
+  skip-cert-verify: true
 - name: 🇦🇺 澳大利亚 (Australia) 07 - xiaohe
   server: 159.13.55.48
   port: 20000
