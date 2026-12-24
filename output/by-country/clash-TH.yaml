@@ -5,19 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - xiaohe
-  server: 82.110.49.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇹🇭 泰国 (Thailand) 02 - xiaohe
   server: 82.110.49.7
   port: 52014
   udp: true
@@ -30,7 +17,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇹🇭 泰国 (Thailand) 03 - xiaohe
+- name: 🇹🇭 泰国 (Thailand) 02 - xiaohe
   server: 82.110.49.17
   port: 1270
   udp: true
@@ -41,6 +28,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇹🇭 泰国 (Thailand) 03 - xiaohe
+  server: 82.110.49.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇹🇭 泰国 (Thailand) 04 - xiaohe
   server: 82.110.49.15
   port: 11371
@@ -68,12 +68,12 @@ proxies:
   port: 80
   udp: true
   type: vless
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
   network: ws
   ws-opts:
-    path: /yay
+    path: /hag
     headers:
-      Host: d37bawnvqx75hf.cloudfront.net
+      Host: dqui7e5fwurxg.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
