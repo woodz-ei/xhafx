@@ -30,7 +30,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇪 爱沙尼亚 (Estonia) 04 - xiaohe
-  server: 158.173.197.17
+  server: 158.173.197.8
   port: 1270
   udp: true
   type: vmess
@@ -41,7 +41,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇪 爱沙尼亚 (Estonia) 05 - xiaohe
-  server: 158.173.197.8
+  server: 158.173.197.17
   port: 1270
   udp: true
   type: vmess

@@ -32,8 +32,8 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: firefox
 - name: 🇵🇹 葡萄牙 (Portugal) 04 - xiaohe
-  server: 185.222.203.17
-  port: 1270
+  server: 185.222.203.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -43,8 +43,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇵🇹 葡萄牙 (Portugal) 05 - xiaohe
-  server: 185.222.203.6
-  port: 11371
+  server: 185.222.203.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

@@ -23,7 +23,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇬 埃及 (Egypt) 03 - xiaohe
-  server: leviko-eg9074.shopingggg.ir
+  server: 87.83.235.17
   port: 1270
   udp: true
   type: vmess
@@ -34,8 +34,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇬 埃及 (Egypt) 04 - xiaohe
-  server: 87.83.235.6
-  port: 11371
+  server: leviko-eg9074.shopingggg.ir
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -45,8 +45,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇬 埃及 (Egypt) 05 - xiaohe
-  server: 87.83.235.17
-  port: 1270
+  server: 87.83.235.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
