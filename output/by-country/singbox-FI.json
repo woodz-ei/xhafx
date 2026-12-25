@@ -25,7 +25,7 @@
       "server": "65.109.214.14",
       "server_port": 3036,
       "method": "chacha20-ietf-poly1305",
-      "password": "oEIwqvy6WfbQ6Yze4IOb_16U-obRWY6w"
+      "password": "vUNL2dTsuF-cox1pFoklHZ7_99DfEFei"
     },
     {
       "type": "vmess",
@@ -41,8 +41,21 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇫🇮 芬兰 (Finland) 05 - xiaohe",
+      "server": "107.149.35.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 06 - xiaohe",
       "server": "77.83.247.149",
       "server_port": 443,
       "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
@@ -52,7 +65,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -62,29 +75,27 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇫🇮 芬兰 (Finland) 06 - xiaohe",
-      "server": "107.149.35.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 07 - xiaohe",
-      "server": "107.149.35.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "82.41.162.246",
+      "server_port": 443,
+      "uuid": "6ef0be70-f97a-449e-8172-3e7b81b65747",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "de09b2g.fi-p2.safetunn.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "McJlRg7CqztfclP5SO-VabRSImxBhLl7SqY6IBmlIHk",
+          "short_id": "0962c67e1369530c"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "f2f5fad2c5c2"
       }
     },
     {
