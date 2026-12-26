@@ -23,9 +23,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: random
 - name: 🇮🇳 印度 (India) 03 - xiaohe
-  server: 155.117.141.17
+  server: 155.117.141.8
   port: 1270
   udp: true
   type: vmess
@@ -49,8 +49,8 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇮🇳 印度 (India) 05 - xiaohe
-  server: 155.117.141.15
-  port: 11371
+  server: 155.117.141.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -71,7 +71,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇳 印度 (India) 07 - xiaohe
-  server: 178.212.35.198
+  server: 155.117.141.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇳 印度 (India) 08 - xiaohe
+  server: in.smrtai.top
   port: 443
   udp: true
   type: vless
@@ -81,18 +92,7 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
   servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇮🇳 印度 (India) 08 - xiaohe
-  server: 155.117.141.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select

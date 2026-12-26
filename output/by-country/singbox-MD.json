@@ -22,7 +22,7 @@
     {
       "type": "vmess",
       "tag": "🇲🇩 摩尔多瓦 (Moldova) 03 - xiaohe",
-      "server": "158.173.196.70",
+      "server": "158.173.196.79",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -35,7 +35,20 @@
     {
       "type": "vmess",
       "tag": "🇲🇩 摩尔多瓦 (Moldova) 04 - xiaohe",
-      "server": "158.173.196.79",
+      "server": "158.173.196.81",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇲🇩 摩尔多瓦 (Moldova) 05 - xiaohe",
+      "server": "158.173.196.70",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -53,7 +66,8 @@
         "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe",
         "🇲🇩 摩尔多瓦 (Moldova) 02 - xiaohe",
         "🇲🇩 摩尔多瓦 (Moldova) 03 - xiaohe",
-        "🇲🇩 摩尔多瓦 (Moldova) 04 - xiaohe"
+        "🇲🇩 摩尔多瓦 (Moldova) 04 - xiaohe",
+        "🇲🇩 摩尔多瓦 (Moldova) 05 - xiaohe"
       ]
     },
     {
@@ -63,7 +77,8 @@
         "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe",
         "🇲🇩 摩尔多瓦 (Moldova) 02 - xiaohe",
         "🇲🇩 摩尔多瓦 (Moldova) 03 - xiaohe",
-        "🇲🇩 摩尔多瓦 (Moldova) 04 - xiaohe"
+        "🇲🇩 摩尔多瓦 (Moldova) 04 - xiaohe",
+        "🇲🇩 摩尔多瓦 (Moldova) 05 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
