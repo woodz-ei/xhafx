@@ -22,7 +22,7 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 03 - xiaohe",
-      "server": "136.176.200.15",
+      "server": "136.176.200.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -35,8 +35,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 04 - xiaohe",
-      "server": "136.176.200.6",
-      "server_port": 11371,
+      "server": "136.176.200.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -59,30 +59,22 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 06 - xiaohe",
-      "server": "136.176.200.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "server": "136.176.200.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
       "type": "hysteria2",
       "tag": "🇹🇼 中国台湾 (Taiwan) 07 - xiaohe",
-      "server": "vpn-tw-002.fastervpn.world",
+      "server": "160.187.100.109",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
@@ -92,22 +84,27 @@
       }
     },
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇹🇼 中国台湾 (Taiwan) 08 - xiaohe",
-      "server": "104.18.94.107",
+      "server": "103.115.109.49",
       "server_port": 443,
-      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "xx.jimobenpao.com",
+        "server_name": "https%253a%252f%252ft.me%252fwangcai2",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 09 - xiaohe",
+      "server": "151.242.189.247",
+      "server_port": 2443,
+      "password": "b652305a-0c63-4527-8cb3-0ea582076124",
+      "tls": {
+        "enabled": true,
+        "server_name": "tw2.freeguard.org",
         "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "xx.jimobenpao.com"
-        }
       }
     },
     {
@@ -122,7 +119,8 @@
         "🇹🇼 中国台湾 (Taiwan) 05 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 06 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 07 - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 08 - xiaohe"
+        "🇹🇼 中国台湾 (Taiwan) 08 - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 09 - xiaohe"
       ]
     },
     {
@@ -136,7 +134,8 @@
         "🇹🇼 中国台湾 (Taiwan) 05 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 06 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 07 - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 08 - xiaohe"
+        "🇹🇼 中国台湾 (Taiwan) 08 - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 09 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
