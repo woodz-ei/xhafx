@@ -12,8 +12,21 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇷🇴 罗马尼亚 (Romania) 02 - xiaohe",
+      "server": "172.111.130.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 03 - xiaohe",
       "server": "85.90.196.146",
       "server_port": 443,
       "uuid": "e9c74198-8649-48c3-af41-6b9463d2f8c9",
@@ -30,19 +43,6 @@
           "public_key": "x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI",
           "short_id": "01312a10bde874ca"
         }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 03 - xiaohe",
-      "server": "172.111.130.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
       }
     },
     {
