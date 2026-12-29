@@ -66,13 +66,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
-  server: 194.38.23.137
-  port: 51348
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
 proxy-groups:
 - name: PROXIES
   type: select
@@ -84,7 +77,6 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -96,6 +88,5 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
 rules:
 - MATCH,PROXIES
