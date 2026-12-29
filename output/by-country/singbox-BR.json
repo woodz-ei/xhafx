@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 (Brazil) 01 - xiaohe",
-      "server": "103.14.27.239",
+      "server": "103.14.27.77",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 (Brazil) 02 - xiaohe",
-      "server": "151.244.213.27",
+      "server": "103.14.27.239",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,7 +22,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 (Brazil) 03 - xiaohe",
-      "server": "151.244.213.36",
+      "server": "151.244.213.27",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -30,7 +30,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 (Brazil) 04 - xiaohe",
-      "server": "151.244.213.9",
+      "server": "151.244.213.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -38,7 +38,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 (Brazil) 05 - xiaohe",
-      "server": "151.244.213.54",
+      "server": "151.244.213.45",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -46,14 +46,30 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 (Brazil) 06 - xiaohe",
-      "server": "151.244.213.45",
+      "server": "151.244.213.54",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇷 巴西 (Brazil) 07 - xiaohe",
+      "server": "151.244.213.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇷 巴西 (Brazil) 08 - xiaohe",
+      "server": "103.14.27.29",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
-      "tag": "🇧🇷 巴西 (Brazil) 07 - xiaohe",
+      "tag": "🇧🇷 巴西 (Brazil) 09 - xiaohe",
       "server": "103.88.232.55",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -66,7 +82,7 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇧🇷 巴西 (Brazil) 08 - xiaohe",
+      "tag": "🇧🇷 巴西 (Brazil) 10 - xiaohe",
       "server": "134.65.224.86",
       "server_port": 33000,
       "password": "21a94b87-449a-4542-8537-af5f97599d5b",
@@ -77,8 +93,29 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇧🇷 巴西 (Brazil) 11 - xiaohe",
+      "server": "151.243.137.69",
+      "server_port": 443,
+      "uuid": "93cd0a98-d0f4-4d4b-87af-e026bdf3d131",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI",
+          "short_id": "6e2db02bd362b772"
+        }
+      }
+    },
+    {
       "type": "vmess",
-      "tag": "🇧🇷 巴西 (Brazil) 09 - xiaohe",
+      "tag": "🇧🇷 巴西 (Brazil) 12 - xiaohe",
       "server": "103.14.27.207",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -102,7 +139,10 @@
         "🇧🇷 巴西 (Brazil) 06 - xiaohe",
         "🇧🇷 巴西 (Brazil) 07 - xiaohe",
         "🇧🇷 巴西 (Brazil) 08 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 09 - xiaohe"
+        "🇧🇷 巴西 (Brazil) 09 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 10 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 11 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 12 - xiaohe"
       ]
     },
     {
@@ -117,7 +157,10 @@
         "🇧🇷 巴西 (Brazil) 06 - xiaohe",
         "🇧🇷 巴西 (Brazil) 07 - xiaohe",
         "🇧🇷 巴西 (Brazil) 08 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 09 - xiaohe"
+        "🇧🇷 巴西 (Brazil) 09 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 10 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 11 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 12 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
