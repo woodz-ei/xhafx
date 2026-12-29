@@ -4,12 +4,17 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇹🇯 TJ 01 - xiaohe",
-      "server": "186.241.190.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "186.241.190.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "vmess",
@@ -40,19 +45,6 @@
     {
       "type": "vmess",
       "tag": "🇹🇯 TJ 04 - xiaohe",
-      "server": "186.241.190.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇯 TJ 05 - xiaohe",
       "server": "186.241.190.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -71,8 +63,7 @@
         "🇹🇯 TJ 01 - xiaohe",
         "🇹🇯 TJ 02 - xiaohe",
         "🇹🇯 TJ 03 - xiaohe",
-        "🇹🇯 TJ 04 - xiaohe",
-        "🇹🇯 TJ 05 - xiaohe"
+        "🇹🇯 TJ 04 - xiaohe"
       ]
     },
     {
@@ -82,8 +73,7 @@
         "🇹🇯 TJ 01 - xiaohe",
         "🇹🇯 TJ 02 - xiaohe",
         "🇹🇯 TJ 03 - xiaohe",
-        "🇹🇯 TJ 04 - xiaohe",
-        "🇹🇯 TJ 05 - xiaohe"
+        "🇹🇯 TJ 04 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
