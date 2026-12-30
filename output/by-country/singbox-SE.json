@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇪 瑞典 (Sweden) 02 - xiaohe",
-      "server": "151.247.88.9",
+      "server": "138.199.55.236",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -30,22 +30,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇪 瑞典 (Sweden) 04 - xiaohe",
-      "server": "138.199.55.243",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇸🇪 瑞典 (Sweden) 05 - xiaohe",
-      "server": "138.199.55.236",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇸🇪 瑞典 (Sweden) 06 - xiaohe",
       "server": "151.247.88.63",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -53,8 +37,24 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇸🇪 瑞典 (Sweden) 07 - xiaohe",
+      "tag": "🇸🇪 瑞典 (Sweden) 05 - xiaohe",
       "server": "151.247.88.27",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇪 瑞典 (Sweden) 06 - xiaohe",
+      "server": "138.199.55.243",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇪 瑞典 (Sweden) 07 - xiaohe",
+      "server": "151.247.88.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -62,40 +62,6 @@
     {
       "type": "vmess",
       "tag": "🇸🇪 瑞典 (Sweden) 08 - xiaohe",
-      "server": "151.247.88.87",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 09 - xiaohe",
-      "server": "79.108.164.182",
-      "server_port": 443,
-      "uuid": "12f2c5df-affe-48f1-bd49-614288282dd1",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "swe.srv.hiddenmedia.pw",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00",
-          "short_id": "e496f788cd4b7402"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 10 - xiaohe",
       "server": "62.93.166.174",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -108,9 +74,35 @@
     },
     {
       "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 11 - xiaohe",
+      "tag": "🇸🇪 瑞典 (Sweden) 09 - xiaohe",
       "server": "45.159.13.8",
       "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 10 - xiaohe",
+      "server": "151.247.88.62",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 11 - xiaohe",
+      "server": "151.247.88.51",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -133,9 +125,26 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇸🇪 瑞典 (Sweden) 13 - xiaohe",
-      "server": "151.247.88.51",
+      "server": "185.229.221.61",
+      "server_port": 443,
+      "uuid": "109bf263-84ae-4383-a535-9aa3afc41fea",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "app.mediarice.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 14 - xiaohe",
+      "server": "62.93.166.180",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -143,23 +152,6 @@
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 14 - xiaohe",
-      "server": "sw3.abyssguard.online",
-      "server_port": 8443,
-      "uuid": "f4826dca-0f6a-4441-9a04-ec25b016eab5",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "sw3.abyssguard.online",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
       }
     },
     {
@@ -183,16 +175,24 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇸🇪 瑞典 (Sweden) 16 - xiaohe",
-      "server": "62.93.166.184",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "79.108.164.182",
+      "server_port": 443,
+      "uuid": "12f2c5df-affe-48f1-bd49-614288282dd1",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "swe.srv.hiddenmedia.pw",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00",
+          "short_id": "e496f788cd4b7402"
+        }
       }
     },
     {
@@ -222,9 +222,26 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇸🇪 瑞典 (Sweden) 19 - xiaohe",
-      "server": "151.247.88.44",
+      "server": "sw3.abyssguard.online",
+      "server_port": 8443,
+      "uuid": "f4826dca-0f6a-4441-9a04-ec25b016eab5",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "sw3.abyssguard.online",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 20 - xiaohe",
+      "server": "151.247.88.53",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -236,22 +253,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 20 - xiaohe",
-      "server": "62.93.166.180",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
       "tag": "🇸🇪 瑞典 (Sweden) 21 - xiaohe",
-      "server": "151.247.88.6",
-      "server_port": 11371,
+      "server": "62.93.166.184",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -263,36 +267,13 @@
     {
       "type": "vless",
       "tag": "🇸🇪 瑞典 (Sweden) 22 - xiaohe",
-      "server": "13.61.204.146",
-      "server_port": 443,
-      "uuid": "63c3eab5-4333-463c-aaff-e2b1dfbadad5",
-      "tls": {
-        "enabled": true,
-        "server_name": "aws92-a1f3.ir-learn.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n",
-        "headers": {
-          "Host": "aws92-a1f3.ir-learn.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 23 - xiaohe",
-      "server": "13.63.224.148",
+      "server": "aws20-a6b4.ir-learn.com",
       "server_port": 443,
       "uuid": "39934ef3-de9f-479f-870e-17a5bb1d6080",
       "tls": {
         "enabled": true,
         "server_name": "aws20-a6b4.ir-learn.com",
-        "insecure": false,
+        "insecure": true,
         "alpn": [
           "http/1.1"
         ],
@@ -304,6 +285,94 @@
       "transport": {
         "type": "ws",
         "path": "/Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 23 - xiaohe",
+      "server": "151.247.88.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 24 - xiaohe",
+      "server": "151.247.88.80",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 25 - xiaohe",
+      "server": "151.247.88.87",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 26 - xiaohe",
+      "server": "45.159.13.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 27 - xiaohe",
+      "server": "151.247.88.44",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 28 - xiaohe",
+      "server": "13.61.204.146",
+      "server_port": 443,
+      "uuid": "63c3eab5-4333-463c-aaff-e2b1dfbadad5",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws92-a1f3.ir-learn.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n"
       }
     },
     {
@@ -333,7 +402,12 @@
         "🇸🇪 瑞典 (Sweden) 20 - xiaohe",
         "🇸🇪 瑞典 (Sweden) 21 - xiaohe",
         "🇸🇪 瑞典 (Sweden) 22 - xiaohe",
-        "🇸🇪 瑞典 (Sweden) 23 - xiaohe"
+        "🇸🇪 瑞典 (Sweden) 23 - xiaohe",
+        "🇸🇪 瑞典 (Sweden) 24 - xiaohe",
+        "🇸🇪 瑞典 (Sweden) 25 - xiaohe",
+        "🇸🇪 瑞典 (Sweden) 26 - xiaohe",
+        "🇸🇪 瑞典 (Sweden) 27 - xiaohe",
+        "🇸🇪 瑞典 (Sweden) 28 - xiaohe"
       ]
     },
     {
@@ -362,7 +436,12 @@
         "🇸🇪 瑞典 (Sweden) 20 - xiaohe",
         "🇸🇪 瑞典 (Sweden) 21 - xiaohe",
         "🇸🇪 瑞典 (Sweden) 22 - xiaohe",
-        "🇸🇪 瑞典 (Sweden) 23 - xiaohe"
+        "🇸🇪 瑞典 (Sweden) 23 - xiaohe",
+        "🇸🇪 瑞典 (Sweden) 24 - xiaohe",
+        "🇸🇪 瑞典 (Sweden) 25 - xiaohe",
+        "🇸🇪 瑞典 (Sweden) 26 - xiaohe",
+        "🇸🇪 瑞典 (Sweden) 27 - xiaohe",
+        "🇸🇪 瑞典 (Sweden) 28 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

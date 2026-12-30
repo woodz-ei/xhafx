@@ -25,12 +25,34 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇨🇱 智利 (Chile) 03 - xiaohe",
+      "server": "130.94.104.132",
+      "server_port": 443,
+      "uuid": "8380a294-f800-4fa1-aa02-fdaaf1e60316",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s",
+          "short_id": "fc3c7dcee5b06c3b"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇨🇱 智利 (Chile) 01 - xiaohe",
-        "🇨🇱 智利 (Chile) 02 - xiaohe"
+        "🇨🇱 智利 (Chile) 02 - xiaohe",
+        "🇨🇱 智利 (Chile) 03 - xiaohe"
       ]
     },
     {
@@ -38,7 +60,8 @@
       "tag": "auto",
       "outbounds": [
         "🇨🇱 智利 (Chile) 01 - xiaohe",
-        "🇨🇱 智利 (Chile) 02 - xiaohe"
+        "🇨🇱 智利 (Chile) 02 - xiaohe",
+        "🇨🇱 智利 (Chile) 03 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
