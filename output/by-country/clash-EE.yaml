@@ -23,17 +23,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
-  server: 158.173.197.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 (Estonia) 04 - xiaohe
   server: 2.27.243.120
   port: 443
   udp: true
@@ -48,6 +37,17 @@ proxies:
     path: /
     headers:
       Host: ''
+- name: 🇪🇪 爱沙尼亚 (Estonia) 04 - xiaohe
+  server: 158.173.197.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
