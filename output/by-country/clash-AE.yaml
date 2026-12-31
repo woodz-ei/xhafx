@@ -5,16 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - xiaohe
-  server: 172.67.209.243
-  port: 443
+  server: 84.235.244.108
+  port: 22573
   udp: true
-  type: trojan
-  password: 01bb2e90-b0a3-8fea-2e5e-111cea1e3e7a
-  sni: d1.charlie4871.workers.dev
-  skip-cert-verify: false
+  type: vless
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
   network: ws
   ws-opts:
-    path: /eyJqdW5rIjoiU1lRWEQyblRrSGUiLCJwcm90b2NvbCI6InRyIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W10sInJlbGF5SWR4Ijo0fQ==
+    path: /
+    headers:
+      Host: uae.unixzone.us
 - name: 🇦🇪 阿联酋 (UAE) 02 - xiaohe
   server: 95.174.68.18
   port: 443

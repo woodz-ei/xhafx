@@ -6,7 +6,7 @@
     {
       "type": "vmess",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe",
-      "server": "87.82.206.15",
+      "server": "87.82.206.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -43,44 +43,8 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe",
-      "server": "31.58.46.233",
-      "server_port": 443,
-      "password": "YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm",
-      "tls": {
-        "enabled": true,
-        "server_name": "lv.bloody-vpn.fun",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "reserve"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe",
-      "server": "87.82.206.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 06 - xiaohe",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe",
       "server": "195.123.213.218",
       "server_port": 443,
       "uuid": "d59ebc9b-7dbb-4794-a033-c6688b986d70",
@@ -101,22 +65,23 @@
     },
     {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 07 - xiaohe",
-      "server": "31.76.104.19",
-      "server_port": 2083,
-      "uuid": "c41d4411-a8d7-4ac4-83ed-4f0398f171ed",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe",
+      "server": "195.123.208.230",
+      "server_port": 443,
+      "uuid": "703403ba-a2e8-48b4-9bb2-1afaa39694a6",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "onecloudstream.com",
-        "insecure": false,
+        "server_name": "www.ubuntu.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM",
+          "short_id": "0487227ce0c90d69"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless-ws"
       }
     },
     {
@@ -128,9 +93,7 @@
         "🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe",
         "🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe",
         "🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe",
-        "🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe",
-        "🇱🇻 拉脱维亚 (Latvia) 06 - xiaohe",
-        "🇱🇻 拉脱维亚 (Latvia) 07 - xiaohe"
+        "🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe"
       ]
     },
     {
@@ -141,9 +104,7 @@
         "🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe",
         "🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe",
         "🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe",
-        "🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe",
-        "🇱🇻 拉脱维亚 (Latvia) 06 - xiaohe",
-        "🇱🇻 拉脱维亚 (Latvia) 07 - xiaohe"
+        "🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

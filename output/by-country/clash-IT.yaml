@@ -5,200 +5,174 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇹 意大利 (Italy) 01 - xiaohe
-  server: 202.50.253.119
+  server: 202.50.253.92
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 02 - xiaohe
-  server: 202.50.253.110
-  port: 19999
+  server: 202.50.253.45
+  port: 2999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 03 - xiaohe
-  server: 202.50.253.36
-  port: 2999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 04 - xiaohe
-  server: 202.50.253.72
-  port: 2999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 05 - xiaohe
-  server: 202.50.253.54
-  port: 2999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 06 - xiaohe
-  server: 202.50.253.9
-  port: 2999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 07 - xiaohe
-  server: 57.131.27.21
-  port: 8388
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: itzvpn@321
-- name: 🇮🇹 意大利 (Italy) 08 - xiaohe
   server: 81.22.36.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 09 - xiaohe
-  server: 202.50.253.128
+- name: 🇮🇹 意大利 (Italy) 04 - xiaohe
+  server: 202.50.253.119
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 05 - xiaohe
+  server: 202.50.253.2
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 06 - xiaohe
+  server: 202.50.253.117
+  port: 2999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 07 - xiaohe
+  server: 202.50.253.47
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 08 - xiaohe
+  server: 202.50.253.36
+  port: 2999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 09 - xiaohe
+  server: 202.50.253.144
+  port: 2999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 10 - xiaohe
-  server: 202.50.253.137
+  server: 202.50.253.56
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 11 - xiaohe
-  server: 81.22.36.6
-  port: 11371
+  server: 202.50.253.126
+  port: 2999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 12 - xiaohe
-  server: 202.50.253.96
-  port: 11371
+  server: 202.50.253.135
+  port: 2999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 13 - xiaohe
-  server: 202.50.253.133
-  port: 52014
+  server: 202.50.253.74
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: ''
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 14 - xiaohe
-  server: 185.164.175.33
-  port: 11371
+  server: 202.50.253.27
+  port: 2999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 15 - xiaohe
-  server: 202.50.253.87
-  port: 11371
+  server: 202.50.253.54
+  port: 2999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 16 - xiaohe
-  server: 185.164.175.151
-  port: 11371
+  server: 202.50.253.108
+  port: 2999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 17 - xiaohe
-  server: 185.164.175.25
-  port: 52014
+  server: 202.50.253.36
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: ''
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 18 - xiaohe
-  server: 185.164.175.114
-  port: 11371
+  server: 202.50.253.18
+  port: 2999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 19 - xiaohe
-  server: 185.164.175.42
-  port: 11371
+  server: 202.50.253.20
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 20 - xiaohe
-  server: 104.105.95.80
-  port: 52446
+  server: 202.50.253.38
+  port: 19999
   udp: true
-  type: hysteria2
-  password: 28b48446ccb714a831ed40b9dbd845e9
-  sni: api.push.apple.com
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: 38db7215428a2328ac66f512b3782c7d
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 21 - xiaohe
-  server: 185.164.175.69
-  port: 11371
+  server: 202.50.253.65
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 22 - xiaohe
+  server: 202.50.253.83
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 23 - xiaohe
+  server: 202.50.253.72
+  port: 2999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 24 - xiaohe
+  server: 202.50.253.101
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 25 - xiaohe
   server: 185.164.175.97
   port: 52014
   udp: true
@@ -211,15 +185,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇮🇹 意大利 (Italy) 23 - xiaohe
-  server: 202.50.253.101
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 24 - xiaohe
-  server: 185.164.175.7
+- name: 🇮🇹 意大利 (Italy) 26 - xiaohe
+  server: 185.164.175.25
   port: 52014
   udp: true
   type: vless
@@ -230,29 +197,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇮🇹 意大利 (Italy) 25 - xiaohe
-  server: 185.164.175.144
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇹 意大利 (Italy) 26 - xiaohe
-  server: 202.50.253.141
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  client-fingerprint: ''
 - name: 🇮🇹 意大利 (Italy) 27 - xiaohe
   server: 202.50.253.69
   port: 11371
@@ -265,8 +210,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇹 意大利 (Italy) 28 - xiaohe
-  server: 185.164.175.89
-  port: 1270
+  server: 202.50.253.87
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -276,7 +221,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇹 意大利 (Italy) 29 - xiaohe
-  server: 202.50.253.42
+  server: 202.50.253.60
   port: 11371
   udp: true
   type: vmess
@@ -287,6 +232,30 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇹 意大利 (Italy) 30 - xiaohe
+  server: 185.164.175.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇮🇹 意大利 (Italy) 31 - xiaohe
+  server: 185.164.175.78
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 (Italy) 32 - xiaohe
   server: 202.50.253.51
   port: 11371
   udp: true
@@ -297,8 +266,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇹 意大利 (Italy) 31 - xiaohe
-  server: 185.164.175.44
+- name: 🇮🇹 意大利 (Italy) 33 - xiaohe
+  server: 185.164.175.144
   port: 1270
   udp: true
   type: vmess
@@ -308,7 +277,58 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇹 意大利 (Italy) 32 - xiaohe
+- name: 🇮🇹 意大利 (Italy) 34 - xiaohe
+  server: 185.164.175.42
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 (Italy) 35 - xiaohe
+  server: 57.131.27.21
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 🇮🇹 意大利 (Italy) 36 - xiaohe
+  server: 185.164.175.80
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 (Italy) 37 - xiaohe
+  server: 185.164.175.133
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 (Italy) 38 - xiaohe
+  server: 185.164.175.153
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 (Italy) 39 - xiaohe
   server: 82.118.16.189
   port: 443
   udp: true
@@ -321,8 +341,8 @@ proxies:
     short-id: 1e9a49dd374c1191
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇮🇹 意大利 (Italy) 33 - xiaohe
-  server: 202.50.253.33
+- name: 🇮🇹 意大利 (Italy) 40 - xiaohe
+  server: 185.164.175.51
   port: 11371
   udp: true
   type: vmess
@@ -332,8 +352,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇹 意大利 (Italy) 34 - xiaohe
-  server: 185.164.175.133
+- name: 🇮🇹 意大利 (Italy) 41 - xiaohe
+  server: 202.50.253.96
   port: 11371
   udp: true
   type: vmess
@@ -343,8 +363,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇹 意大利 (Italy) 35 - xiaohe
-  server: 81.22.36.8
+- name: 🇮🇹 意大利 (Italy) 42 - xiaohe
+  server: 185.164.175.114
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 (Italy) 43 - xiaohe
+  server: 149.22.91.238
   port: 1270
   udp: true
   type: vmess
@@ -354,8 +385,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇹 意大利 (Italy) 36 - xiaohe
-  server: 185.164.175.78
+- name: 🇮🇹 意大利 (Italy) 44 - xiaohe
+  server: 202.50.253.6
   port: 11371
   udp: true
   type: vmess
@@ -365,8 +396,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇹 意大利 (Italy) 37 - xiaohe
-  server: 185.164.175.153
+- name: 🇮🇹 意大利 (Italy) 45 - xiaohe
+  server: 185.164.175.26
   port: 1270
   udp: true
   type: vmess
@@ -376,7 +407,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇹 意大利 (Italy) 38 - xiaohe
+- name: 🇮🇹 意大利 (Italy) 46 - xiaohe
   server: 213.109.192.190
   port: 443
   udp: true
@@ -389,7 +420,44 @@ proxies:
     short-id: 4ed57c6cd3bc1096
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇮🇹 意大利 (Italy) 39 - xiaohe
+- name: 🇮🇹 意大利 (Italy) 47 - xiaohe
+  server: 202.50.253.33
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 (Italy) 48 - xiaohe
+  server: 202.50.253.133
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ''
+- name: 🇮🇹 意大利 (Italy) 49 - xiaohe
+  server: 45.137.201.170
+  port: 443
+  udp: true
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4
+    short-id: 165392389d994467
+  servername: bl2-mwscloud.msemse.ru
+  client-fingerprint: firefox
+- name: 🇮🇹 意大利 (Italy) 50 - xiaohe
   server: bl3-mwscloud.msemse.ru
   port: 443
   udp: true
@@ -446,6 +514,17 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 37 - xiaohe
   - 🇮🇹 意大利 (Italy) 38 - xiaohe
   - 🇮🇹 意大利 (Italy) 39 - xiaohe
+  - 🇮🇹 意大利 (Italy) 40 - xiaohe
+  - 🇮🇹 意大利 (Italy) 41 - xiaohe
+  - 🇮🇹 意大利 (Italy) 42 - xiaohe
+  - 🇮🇹 意大利 (Italy) 43 - xiaohe
+  - 🇮🇹 意大利 (Italy) 44 - xiaohe
+  - 🇮🇹 意大利 (Italy) 45 - xiaohe
+  - 🇮🇹 意大利 (Italy) 46 - xiaohe
+  - 🇮🇹 意大利 (Italy) 47 - xiaohe
+  - 🇮🇹 意大利 (Italy) 48 - xiaohe
+  - 🇮🇹 意大利 (Italy) 49 - xiaohe
+  - 🇮🇹 意大利 (Italy) 50 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -490,5 +569,16 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 37 - xiaohe
   - 🇮🇹 意大利 (Italy) 38 - xiaohe
   - 🇮🇹 意大利 (Italy) 39 - xiaohe
+  - 🇮🇹 意大利 (Italy) 40 - xiaohe
+  - 🇮🇹 意大利 (Italy) 41 - xiaohe
+  - 🇮🇹 意大利 (Italy) 42 - xiaohe
+  - 🇮🇹 意大利 (Italy) 43 - xiaohe
+  - 🇮🇹 意大利 (Italy) 44 - xiaohe
+  - 🇮🇹 意大利 (Italy) 45 - xiaohe
+  - 🇮🇹 意大利 (Italy) 46 - xiaohe
+  - 🇮🇹 意大利 (Italy) 47 - xiaohe
+  - 🇮🇹 意大利 (Italy) 48 - xiaohe
+  - 🇮🇹 意大利 (Italy) 49 - xiaohe
+  - 🇮🇹 意大利 (Italy) 50 - xiaohe
 rules:
 - MATCH,PROXIES
