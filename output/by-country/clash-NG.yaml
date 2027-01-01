@@ -27,7 +27,7 @@ proxies:
   sni: la.freeguard.org
   skip-cert-verify: false
 - name: 🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe
-  server: 31.57.98.15
+  server: 31.57.98.6
   port: 11371
   udp: true
   type: vmess
@@ -38,7 +38,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇳🇬 尼日利亚 (Nigeria) 05 - xiaohe
-  server: 31.57.98.6
+  server: 31.57.98.15
   port: 11371
   udp: true
   type: vmess
