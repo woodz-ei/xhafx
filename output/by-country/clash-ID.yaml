@@ -23,7 +23,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇮🇩 印尼 (Indonesia) 03 - xiaohe
   server: 87.229.48.17
   port: 1270
@@ -49,7 +49,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: firefox
 - name: 🇮🇩 印尼 (Indonesia) 05 - xiaohe
-  server: 87.229.48.6
+  server: 87.229.48.15
   port: 11371
   udp: true
   type: vmess
@@ -71,7 +71,15 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇩 印尼 (Indonesia) 07 - xiaohe
-  server: 87.229.48.15
+  server: 172.235.244.154
+  port: 2443
+  udp: true
+  type: hysteria2
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: ja.freeguard.org
+  skip-cert-verify: false
+- name: 🇮🇩 印尼 (Indonesia) 08 - xiaohe
+  server: 87.229.48.6
   port: 11371
   udp: true
   type: vmess
@@ -80,14 +88,6 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 08 - xiaohe
-  server: 172.235.244.154
-  port: 2443
-  udp: true
-  type: hysteria2
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  sni: ja.freeguard.org
   skip-cert-verify: false
 proxy-groups:
 - name: PROXIES

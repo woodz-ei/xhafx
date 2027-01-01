@@ -14,7 +14,7 @@
     {
       "type": "vmess",
       "tag": "🇧🇷 巴西 (Brazil) 02 - xiaohe",
-      "server": "151.244.213.53",
+      "server": "151.244.213.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -27,7 +27,7 @@
     {
       "type": "vmess",
       "tag": "🇧🇷 巴西 (Brazil) 03 - xiaohe",
-      "server": "151.244.213.42",
+      "server": "151.244.213.24",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -40,8 +40,8 @@
     {
       "type": "vmess",
       "tag": "🇧🇷 巴西 (Brazil) 04 - xiaohe",
-      "server": "151.244.213.51",
-      "server_port": 11371,
+      "server": "103.14.27.207",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -53,8 +53,8 @@
     {
       "type": "vmess",
       "tag": "🇧🇷 巴西 (Brazil) 05 - xiaohe",
-      "server": "103.88.232.55",
-      "server_port": 1270,
+      "server": "151.244.213.51",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -79,7 +79,7 @@
     {
       "type": "vmess",
       "tag": "🇧🇷 巴西 (Brazil) 07 - xiaohe",
-      "server": "151.244.213.8",
+      "server": "151.244.213.53",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -92,34 +92,8 @@
     {
       "type": "vmess",
       "tag": "🇧🇷 巴西 (Brazil) 08 - xiaohe",
-      "server": "103.14.27.207",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇷 巴西 (Brazil) 09 - xiaohe",
-      "server": "151.244.213.24",
+      "server": "151.244.213.42",
       "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇷 巴西 (Brazil) 10 - xiaohe",
-      "server": "151.244.213.17",
-      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -140,9 +114,7 @@
         "🇧🇷 巴西 (Brazil) 05 - xiaohe",
         "🇧🇷 巴西 (Brazil) 06 - xiaohe",
         "🇧🇷 巴西 (Brazil) 07 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 08 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 09 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 10 - xiaohe"
+        "🇧🇷 巴西 (Brazil) 08 - xiaohe"
       ]
     },
     {
@@ -156,9 +128,7 @@
         "🇧🇷 巴西 (Brazil) 05 - xiaohe",
         "🇧🇷 巴西 (Brazil) 06 - xiaohe",
         "🇧🇷 巴西 (Brazil) 07 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 08 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 09 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 10 - xiaohe"
+        "🇧🇷 巴西 (Brazil) 08 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

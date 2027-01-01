@@ -12,19 +12,15 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe
+  server: 92.223.88.176
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
   server: 158.173.198.8
   port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
-  server: 158.173.198.15
-  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -45,7 +41,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe
-  server: 158.173.198.6
+  server: 158.173.198.15
   port: 11371
   udp: true
   type: vmess
@@ -55,13 +51,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 06 - xiaohe
-  server: 92.223.88.176
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -72,7 +61,6 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe
-  - 🇱🇺 卢森堡 (Luxembourg) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -83,6 +71,5 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe
-  - 🇱🇺 卢森堡 (Luxembourg) 06 - xiaohe
 rules:
 - MATCH,PROXIES
