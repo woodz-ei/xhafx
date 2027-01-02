@@ -5,34 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 瑞典 (Sweden) 01 - xiaohe
-  server: 151.247.88.27
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 02 - xiaohe
-  server: 151.247.88.63
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 03 - xiaohe
   server: 45.159.13.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 04 - xiaohe
+- name: 🇸🇪 瑞典 (Sweden) 02 - xiaohe
+  server: 151.247.88.27
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 03 - xiaohe
   server: 151.247.88.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 05 - xiaohe
+- name: 🇸🇪 瑞典 (Sweden) 04 - xiaohe
   server: 144.31.179.119
   port: 443
   udp: true
@@ -45,18 +38,7 @@ proxies:
     short-id: a010989006a71b7d
   servername: api.orechkin.store
   client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 06 - xiaohe
-  server: 62.93.166.169
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 07 - xiaohe
+- name: 🇸🇪 瑞典 (Sweden) 05 - xiaohe
   server: 138.124.86.230
   port: 48115
   udp: true
@@ -68,51 +50,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-- name: 🇸🇪 瑞典 (Sweden) 08 - xiaohe
-  server: 62.93.166.180
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 09 - xiaohe
-  server: 45.159.13.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 10 - xiaohe
-  server: 151.247.88.87
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 11 - xiaohe
-  server: 151.247.88.53
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 12 - xiaohe
+- name: 🇸🇪 瑞典 (Sweden) 06 - xiaohe
   server: 151.247.88.44
   port: 1270
   udp: true
@@ -123,86 +61,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 13 - xiaohe
-  server: 151.247.88.35
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 14 - xiaohe
-  server: 62.93.166.148
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 15 - xiaohe
-  server: 151.247.88.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 16 - xiaohe
-  server: 45.159.13.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 17 - xiaohe
-  server: 151.247.88.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 18 - xiaohe
-  server: 79.108.164.182
-  port: 443
-  udp: true
-  type: vless
-  uuid: 12f2c5df-affe-48f1-bd49-614288282dd1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00
-    short-id: e496f788cd4b7402
-  servername: swe.srv.hiddenmedia.pw
-  client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 19 - xiaohe
-  server: 151.247.88.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 20 - xiaohe
+- name: 🇸🇪 瑞典 (Sweden) 07 - xiaohe
   server: 45.159.13.8
   port: 1270
   udp: true
@@ -213,8 +72,15 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 21 - xiaohe
-  server: 62.93.166.174
+- name: 🇸🇪 瑞典 (Sweden) 08 - xiaohe
+  server: 151.247.88.63
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 09 - xiaohe
+  server: 62.93.166.148
   port: 1270
   udp: true
   type: vmess
@@ -224,7 +90,29 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 22 - xiaohe
+- name: 🇸🇪 瑞典 (Sweden) 10 - xiaohe
+  server: 62.93.166.180
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 11 - xiaohe
+  server: 151.247.88.87
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 12 - xiaohe
   server: 151.247.88.71
   port: 1270
   udp: true
@@ -235,18 +123,29 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 23 - xiaohe
-  server: sw3.abyssguard.online
-  port: 8443
+- name: 🇸🇪 瑞典 (Sweden) 13 - xiaohe
+  server: 45.159.13.17
+  port: 1270
   udp: true
-  type: vless
-  uuid: f4826dca-0f6a-4441-9a04-ec25b016eab5
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: sw3.abyssguard.online
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 24 - xiaohe
+- name: 🇸🇪 瑞典 (Sweden) 14 - xiaohe
+  server: 151.247.88.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 15 - xiaohe
   server: 82.41.162.192
   port: 443
   udp: true
@@ -259,7 +158,72 @@ proxies:
     short-id: 72970fffa25bc747
   servername: ad3b88t.se5.h1clayd.shop
   client-fingerprint: ''
-- name: 🇸🇪 瑞典 (Sweden) 25 - xiaohe
+- name: 🇸🇪 瑞典 (Sweden) 16 - xiaohe
+  server: 144.31.235.60
+  port: 8443
+  udp: true
+  type: vless
+  uuid: f4826dca-0f6a-4441-9a04-ec25b016eab5
+  flow: xtls-rprx-vision
+  tls: true
+  servername: sw3.abyssguard.online
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 17 - xiaohe
+  server: 62.93.166.169
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 18 - xiaohe
+  server: 151.247.88.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 19 - xiaohe
+  server: 79.108.164.182
+  port: 443
+  udp: true
+  type: vless
+  uuid: 12f2c5df-affe-48f1-bd49-614288282dd1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00
+    short-id: e496f788cd4b7402
+  servername: swe.srv.hiddenmedia.pw
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 20 - xiaohe
+  server: 62.182.192.247
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 8e45bf00-1479-42fc-93b4-2afea7940557
+  sni: se.sk33t.lol
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 21 - xiaohe
+  server: 151.247.88.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 22 - xiaohe
   server: 13.63.224.148
   port: 443
   udp: true
@@ -299,9 +263,6 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 20 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 21 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 22 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 23 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 24 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 25 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -329,8 +290,5 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 20 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 21 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 22 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 23 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 24 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 25 - xiaohe
 rules:
 - MATCH,PROXIES
